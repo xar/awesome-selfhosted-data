@@ -1,0 +1,11 @@
+name: Bilis
+website_url: https://bilis.app
+description: Log storage and search - accepts logs over OTLP/HTTP from any OpenTelemetry-compatible shipper into ClickHouse, with full-text search, severity/service/time filters and live tail.
+licenses:
+  - FSL-1.1-ALv2
+platforms:
+  - PHP
+  - Docker
+tags:
+  - Monitoring & Status Pages
+source_code_url: https://github.com/bilisapp/bilis
